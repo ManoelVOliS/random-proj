@@ -29,7 +29,7 @@ services:
     container_name: random-proj-frontend
     restart: unless-stopped
     ports:
-      - "3000:3000"
+      - "3080:3000"
     environment:
       - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-http://100.76.56.62:3001}
     depends_on:
