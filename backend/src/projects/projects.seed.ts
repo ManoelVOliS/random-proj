@@ -1,0 +1,98 @@
+import { DurationType } from './project.schema';
+
+export interface SeedProject {
+  title: string;
+  area: string;
+  duration: DurationType;
+}
+
+// 80 projetos inéditos: 24x 30m, 24x 1h, 18x 3d, 14x 5d (cobre 55 dias + folga de rerolls)
+export const SEED_PROJECTS: SeedProject[] = [
+  // === 30 MIN (24) ===
+  { title: 'Aplicativo de receitas com filtro por 3 ingredientes da geladeira', area: 'App Mobile', duration: '30m' },
+  { title: 'Calculadora rápida de margem de lucro e preço de venda', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Gerador de paletas de cores acessíveis com contraste WCAG', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Extensão de navegador para salvar snippets de código com 1 clique', area: 'Browser Ext', duration: '30m' },
+  { title: 'Mini-jogo 2D de reflexo: clique nos alvos antes do tempo zerar', area: 'Game Dev', duration: '30m' },
+  { title: 'Conversor de JSON para TypeScript interfaces em tempo real', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Timer Pomodoro minimalista com sons ambientes sintetizados', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'CLI que gera README.md estruturado a partir do package.json', area: 'CLI / Automação', duration: '30m' },
+  { title: 'Jogo 2D da cobrinha (Snake) em Canvas com placar local', area: 'Game Dev', duration: '30m' },
+  { title: 'Calculadora de taxa de frete e comissão para marketplaces', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'App web de lista de compras agrupada por corredor do mercado', area: 'App Mobile', duration: '30m' },
+  { title: 'Gerador de senhas fortes com estimativa visual de entropia', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Extensão que bloqueia sites distrativos durante blocos de foco', area: 'Browser Ext', duration: '30m' },
+  { title: 'Mini-jogo 2D Pong contra IA simples no navegador', area: 'Game Dev', duration: '30m' },
+  { title: 'Preview ao vivo de Markdown com exportação para HTML limpo', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Calculadora de valor-hora para freelancers considerando férias e impostos', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Gerador de QR Code customizado para Wi-Fi e links', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'CLI para renomear arquivos em lote por padrão regex', area: 'CLI / Automação', duration: '30m' },
+  { title: 'Jogo 2D de memória com ícones geométricos e contador de jogadas', area: 'Game Dev', duration: '30m' },
+  { title: 'Rastreador simples de água ingerida no dia com metas', area: 'App Mobile', duration: '30m' },
+  { title: 'Simulador de parcelamento com juros compostos vs desconto à vista', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Extensão de notas rápidas flutuantes por domínio visitado', area: 'Browser Ext', duration: '30m' },
+  { title: 'Gerador de dados falsos (nomes, CPFs válidos de teste, emails) para devs', area: 'Web / Ferramenta', duration: '30m' },
+  { title: 'Mini-jogo 2D Flappy Square com gravidade e obstáculos aleatórios', area: 'Game Dev', duration: '30m' },
+
+  // === 1 HORA (24) ===
+  { title: 'Protótipo de jogo 2D RPG top-down com mapa tilemap e colisão', area: 'Game Dev', duration: '1h' },
+  { title: 'Calculadora de precificação web para serviços com exportação em PDF', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'App de receitas com lista de compras automática e porções dinâmicas', area: 'App Mobile', duration: '1h' },
+  { title: 'Micro-ferramenta de link na bio editável com tema claro/escuro', area: 'SaaS', duration: '1h' },
+  { title: 'Jogo 2D Breakout (quebra-blocos) com power-ups básicos', area: 'Game Dev', duration: '1h' },
+  { title: 'Kanban pessoal offline-first com drag and drop e localStorage', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'Gerador de faturas/recibos simples para freelancers em PDF', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'Jogo 2D de digitação rápida: destrua meteoros digitando palavras', area: 'Game Dev', duration: '1h' },
+  { title: 'Monitor de tempo por projeto com gráfico simples de barras da semana', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'App de controle de hábitos diários com heatmap estilo GitHub', area: 'App Mobile', duration: '1h' },
+  { title: 'Extensão de navegador que extrai todas as cores e fontes de uma página', area: 'Browser Ext', duration: '1h' },
+  { title: 'CLI que faz backup compactado de pastas selecionadas com timestamp', area: 'CLI / Automação', duration: '1h' },
+  { title: 'Simulador de precificação para produtos digitais (SaaS tiers)', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'Jogo 2D Space Invaders minimalista em HTML5 Canvas', area: 'Game Dev', duration: '1h' },
+  { title: 'Editor visual de variáveis CSS com exportação pronta para Tailwind', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'App de divisão de contas entre amigos com cálculo de quem paga quem', area: 'App Mobile', duration: '1h' },
+  { title: 'Micro-SaaS de página de status (status page) com checklist de serviços', area: 'SaaS', duration: '1h' },
+  { title: 'Jogo 2D puzzle deslizante (15-puzzle) com cronômetro e recorde', area: 'Game Dev', duration: '1h' },
+  { title: 'Painel de bookmarks inteligentes com tags e busca instantânea', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'Ferramenta web de comparação de textos (diff viewer) lado a lado', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'App de flashcards para revisão espaçada simples', area: 'App Mobile', duration: '1h' },
+  { title: 'Sintetizador musical simples no navegador usando Web Audio API', area: 'Web / Ferramenta', duration: '1h' },
+  { title: 'Jogo 2D de torre de defesa (Tower Defense) com 1 mapa e 2 torres', area: 'Game Dev', duration: '1h' },
+  { title: 'CLI interativa para criar templates de projetos com perguntas no terminal', area: 'CLI / Automação', duration: '1h' },
+
+  // === 3 DIAS (18) ===
+  { title: 'Sistema de precificação web completo com custos fixos, margem e impostos', area: 'Web / Ferramenta', duration: '3d' },
+  { title: 'Jogo 2D de plataforma com física básica, pulo duplo e 3 fases', area: 'Game Dev', duration: '3d' },
+  { title: 'Micro-SaaS de agendamento simples com link público e bloqueio de horários', area: 'SaaS', duration: '3d' },
+  { title: 'Aplicativo de receitas com cadastro, favoritos e modo cozinha passo a passo', area: 'App Mobile', duration: '3d' },
+  { title: 'Micro-SaaS de encurtador de links com analytics de cliques por dia', area: 'SaaS', duration: '3d' },
+  { title: 'Jogo 2D RPG top-down com NPCs, sistema de diálogo e inventário simples', area: 'Game Dev', duration: '3d' },
+  { title: 'Dashboard financeiro pessoal com importação de CSV e categorias', area: 'Web / Ferramenta', duration: '3d' },
+  { title: 'Micro-SaaS de formulários web com webhook e exportação em CSV', area: 'SaaS', duration: '3d' },
+  { title: 'Jogo 2D roguelike de masmorra procedural (geração de salas aleatórias)', area: 'Game Dev', duration: '3d' },
+  { title: 'App de diário de treinos com histórico de cargas e progressão', area: 'App Mobile', duration: '3d' },
+  { title: 'Ferramenta web de mock API (crie endpoints JSON fake em segundos)', area: 'Web / Ferramenta', duration: '3d' },
+  { title: 'Extensão de navegador para gerenciar abas em sessões de trabalho', area: 'Browser Ext', duration: '3d' },
+  { title: 'Jogo 2D de cartas (batalha por turnos simples contra bot)', area: 'Game Dev', duration: '3d' },
+  { title: 'Micro-SaaS de quadros de feedback público com votação de features', area: 'SaaS', duration: '3d' },
+  { title: 'App de planejamento semanal de refeições com lista de compras integrada', area: 'App Mobile', duration: '3d' },
+  { title: 'CLI de monitoramento de endpoints HTTP com alertas no terminal/webhook', area: 'CLI / Automação', duration: '3d' },
+  { title: 'Editor de pixel art 2D no navegador com camadas e exportação PNG', area: 'Web / Ferramenta', duration: '3d' },
+  { title: 'Jogo 2D survivor (estilo Vampire Survivors) com ondas de inimigos', area: 'Game Dev', duration: '3d' },
+
+  // === 5 DIAS (14) ===
+  { title: 'Micro-SaaS de controle de assinaturas recorrentes com alertas de renovação', area: 'SaaS', duration: '5d' },
+  { title: 'Jogo 2D RPG completo de 1 dungeon com combate por turnos, loot e boss', area: 'Game Dev', duration: '5d' },
+  { title: 'Plataforma web de precificação e orçamentos enviáveis por link para clientes', area: 'SaaS', duration: '5d' },
+  { title: 'Aplicativo completo de receitas com busca, lista de compras e coleção pessoal', area: 'App Mobile', duration: '5d' },
+  { title: 'Micro-SaaS de CRM enxuto para freelancers (leads, propostas e follow-ups)', area: 'SaaS', duration: '5d' },
+  { title: 'Jogo 2D roguelike de cartas (deckbuilder) jogável no navegador', area: 'Game Dev', duration: '5d' },
+  { title: 'Micro-SaaS de changelog público para produtos de software', area: 'SaaS', duration: '5d' },
+  { title: 'Plataforma de gestão de micro-metas e hábitos com gamificação e relatórios', area: 'App Mobile', duration: '5d' },
+  { title: 'Jogo 2D de simulação de lojinha (compra, estoque, clientes e upgrades)', area: 'Game Dev', duration: '5d' },
+  { title: 'Micro-SaaS de monitoramento de uptime com histórico de incidentes', area: 'SaaS', duration: '5d' },
+  { title: 'Ferramenta colaborativa de quadro branco (whiteboard) em tempo real', area: 'Web / Ferramenta', duration: '5d' },
+  { title: 'Jogo 2D Metroidvania mini com mapa interconectado e 2 habilidades desbloqueáveis', area: 'Game Dev', duration: '5d' },
+  { title: 'Micro-SaaS de portal do cliente para entrega de arquivos e aprovações', area: 'SaaS', duration: '5d' },
+  { title: 'App web de finanças para pequenos negócios (fluxo de caixa + precificação)', area: 'SaaS', duration: '5d' },
+];
